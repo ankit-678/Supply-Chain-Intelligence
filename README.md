@@ -1027,7 +1027,7 @@ supply-chain analytics solution.
 
 ## Author
 
-**Shreyash Vats**
+**ANKITA MOHAPATRA**
 
 Built as an end-to-end portfolio project demonstrating:
 
